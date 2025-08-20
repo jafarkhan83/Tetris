@@ -79,3 +79,4 @@ class Game:
             self.game_over = False
             self.current_block = self.get_random_block()
             self.next_block = self.get_random_block()
+            self.score = 0
